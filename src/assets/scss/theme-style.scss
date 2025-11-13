@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #fff;
+  color: #333;
+  padding: 0;
+  margin: 0;
+  line-height: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  margin: 0;
+}
+
+.container {
+  margin-inline: auto;
+  max-width: 1580px;
+  display: block;
+  width: 100%;
+}
+
+.main-header {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(236, 236, 236, 1);
+
+  .header-content {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+
+    .header-navigation {
+      ul {
+        display: flex;
+        gap: 7px;
+        margin: 0;
+        padding: 3.5px 0;
+
+        list-style-type: none;
+
+        .check-mark {
+          display: flex;
+          gap: 3px;
+        }
+
+        li {
+          font-weight: 400;
+          font-size: 13px;
+          line-height: 13px;
+          color: rgba(126, 126, 126, 1);
+          cursor: pointer;
+
+
+          small {
+            color: rgba(126, 126, 126, 1);
+            font-weight: 400;
+            line-height: 13px;
+            font-size: 13px;
+          }
+
+          &::after {
+            content: '|';
+            position: relative;
+            margin-left: 10px;
+            color: #999;
+          }
+
+          &:last-child::after {
+            content: '';
+          }
+        }
+      }
+    }
+
+    .second-navigation {
+      ul {
+        display: flex;
+        gap: 8px;
+      }
+    }
+
+    .title {
+      small {
+        font-weight: 700;
+        line-height: 10px;
+        font-size: 14px;
+        color: rgba(59, 183, 126, 1);
+      }
+    }
+
+    .contacts {
+    }
+  }
+}
+
+.main-page {
+  padding: 30px 0;
+
+  .main-content {
+    display: flex;
+    align-items: center;
+
+    .search {
+      margin-left: 72px;
+
+      .input-with-button {
+        position: relative;
+        display: inline-block;
+        border: 2px solid rgba(188, 227, 201, 1);
+        max-width: 600px;
+        width: 600px;
+        border-radius: 2px;
+      }
+
+      .input-with-button input {
+        width: 80%;
+        margin: 15px;
+        border: none;
+      }
+
+      .input-with-button input::placeholder {
+        font-style: italic;
+      }
+
+      .input-with-button input:focus {
+        outline: none;
+        box-shadow: none;
+
+      }
+
+      .input-with-button button {
+        position: absolute;
+        right: 6px;
+        top: 5px;
+        background-color: rgba(59, 183, 126, 1);
+        width: 95px;
+        height: 40px;
+        border-radius: 3px;
+        border: none;
+        color: #fff;
+      }
+    }
+
+    .vendor {
+      margin-left: 126px;
+
+      button {
+        background-color: #fff;
+        border: 1px solid rgba(236, 236, 236, 1);
+        border-radius: 5px;
+        padding: 7px 14px;
+
+        .button-title {
+          font-family: "Quicksand", sans-serif;
+          font-size: 14px;
+          line-height: 26px;
+          letter-spacing: 0.5px;
+          font-weight: 500;
+          margin-right: 4px;
+
+          color: rgba(59, 183, 126, 1);
+        }
+      }
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+
+      .left-side-icon {
+        position: relative;
+
+        .count {
+          display: block;
+          text-align: center;
+          width: 20px;
+          height: 20px;
+          position: absolute;
+          top: -15px;
+          left: 15px;
+          border-radius: 20px;
+          color: rgba(255, 255, 255, 1);
+          font-size: 12px;
+          line-height: 20px;
+          background-color: rgba(59, 183, 126, 1);
+        }
+      }
+
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 16px;
+        color: rgba(126, 126, 126, 1);
+      }
+
+      .rounded {
+        display: flex;
+        align-items: baseline;
+        gap: 7px;
+      }
+    }
+  }
+}
+
+.categories {
+  border-top: 1px solid rgba(236, 236, 236, 1);
+
+  .categories-content {
+    margin-top: 13px;
+
+    .categories-button {
+      button {
+        display: flex;
+        gap: 8px;
+        background-color: rgba(59, 183, 126, 1);
+        border-radius: 5px;
+        padding-inline: 24px;
+        border: none;
+
+        span {
+          font-family: "Quicksand", sans-serif;
+          line-height: 44px;
+          color: rgba(255, 255, 255, 1);
+          font-size: 16px;
+          font-weight: 700;
+        }
+      }
+    }
+  }
+}
+
