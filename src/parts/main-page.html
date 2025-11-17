@@ -3,11 +3,437 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="/js/components.js"></script>
+    <script defer src="/js/components.js"></script>
+    <script defer src="/node_modules/slick-carousel/slick/slick.js"></script>
+    <script defer src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <link rel="stylesheet" href="/css/normalize.min.css" />
     <link rel="stylesheet" href="/css/theme-style.css" />
     <title>Document</title>
 </head>
 <body>
+<div class="main-page">
+    <div class="main-container">
+        <div class="banner">
+            <img src="/img/Section.png" alt="">
+            <div class="search">
+                <div class="input-with-button">
+                    <input type="email" placeholder="Your email address">
+                    <button type="button">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="popular-product">
+            <div class="left-side">
+                <div class="left-side-title">
+                    <span>Popular Products</span>
+                    <div class="left-side-catalog">
+                        <ul>
+                            <li>All</li>
+                            <li>Baking material</li>
+                            <li>Fresh Fruits</li>
+                            <li>Milks & Dairies</li>
+                            <li>Meats</li>
+                            <li>Vegetables</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/red_rice.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Fresh Fruit
+                            </h3>
+                            <h2>Seeds of Change Organic Red Rice</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>NestFood</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$28.85</span>
+                                    <small>$32.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/chicken_meatballs.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Bread and Juice
+                            </h3>
+                            <h2>All Natural Style Chicken
+                                Meatballs</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>NestFood</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$52.85</span>
+                                    <small>$55.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/kettle_corn.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Baking material
+                            </h3>
+                            <h2>Angie’s Sweet & Salty
+                                Kettle Corn</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>NestFood</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$48.85</span>
+                                    <small>$52.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img1.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Baking material
+                            </h3>
+                            <h2>Foster Farms Takeout
+                                Crispy Classic</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Country Crock</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$17.85</span>
+                                    <small>$19.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img2.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Fresh Fruit
+                            </h3>
+                            <h2>Blue Almonds Lightly
+                                Salted Vegetables</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Country Crock</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$23.85</span>
+                                    <small>$25.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img3.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Fresh Fruit
+                            </h3>
+                            <h2>Chobani Complete
+                                Vanilla Greek Yogurt</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Country Crock</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$54.85</span>
+                                    <small>$55.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img4.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Baking material
+                            </h3>
+                            <h2>Haagen Caramel Cone
+                                Ice Cream Boxed</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Hambger Hel</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$22.85</span>
+                                    <small>$24.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img5.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Fresh Seafood
+                            </h3>
+                            <h2>Gorton’s Beer Battered
+                                Fish Fillets</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Hambger Hel</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$23.85</span>
+                                    <small>$25.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img6.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Clothing & beauty
+                            </h3>
+                            <h2>Encore Seafoods
+                                Stuffed Alaskan</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Hambger Hel</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$35.85</span>
+                                    <small>$37.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img7.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Baking material
+                            </h3>
+                            <h2>Canada Dry Ginger Ale –
+                                2 L Bottle</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Hambger Hel</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$32.85</span>
+                                    <small>$33.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img8.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Baking material
+                            </h3>
+                            <h2>Extra virgin olive oil,
+                                canola oil, nonfat</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Totino's Pizza</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$58.00</span>
+                                    <small>$60.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img9.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Baking material </h3>
+                            <h2>Frozen vegetables
+                                broccoli, spinach</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Totino's Pizza</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$71.00</span>
+                                    <small>$75.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img10.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Fresh Fruit
+                            </h3>
+                            <h2>Frozen fruit strawberry,
+                                berries</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Maruchan Ramen</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$78.00</span>
+                                    <small>$98.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img11.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Bread and Juice
+                            </h3>
+                            <h2>Pre-portioned, low-fat
+                                ice cream yogurt</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>Maruchan Ramen</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$79.00</span>
+                                    <small>$99.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img12.png" alt="">
+                        </div>
+                        <div class="card-title">
+                            <h3>
+                                Baking material
+                            </h3>
+                            <h2>Dried fruit: apricots,
+                                figs, prunes</h2>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <small>By <span>USA Noodle Soup</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$56.00</span>
+                                    <small>$76.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="">
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
+            <div class="right-side">
+                <div class="category">
 
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

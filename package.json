@@ -15,5 +15,8 @@
         "gulp-sourcemaps": "^3.0.0",
         "prettier": "^3.5.3",
         "sass": "^1.69.0"
+    },
+    "dependencies": {
+        "slick-carousel": "^1.8.1"
     }
 }
