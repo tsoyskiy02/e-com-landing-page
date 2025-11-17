@@ -301,6 +301,7 @@ p {
   .main-container {
     max-width: 1912px;
     width: 100%;
+    margin: 0 auto;
 
     .banner {
       position: relative;
@@ -349,11 +350,13 @@ p {
 
     .popular-product {
       display: flex;
-      margin-top: 35px;
+      justify-content: space-between;
       max-width: 1610px;
-      margin-inline: auto;
+      width: 100%;
+      margin: 35px auto 0;
 
       .left-side {
+        width: 70%;
 
         .cards {
           display: flex;
@@ -465,6 +468,7 @@ p {
           display: flex;
           justify-content: space-between;
           margin-bottom: 28px;
+          margin-right: 40px;
 
           span {
             font-size: 18px;
@@ -502,17 +506,223 @@ p {
             }
           }
         }
+
+        .left-side-card {
+          margin-top: 30px;
+          margin-bottom: 30px;
+
+          .wrapper {
+            display: flex;
+            justify-content: space-between;
+
+            .deals {
+              color: rgba(59, 183, 126, 1);
+              font-weight: 400;
+              font-size: 16px;
+              line-height: 26px;
+            }
+
+            .title {
+              color: rgba(37, 61, 78, 1);
+              font-weight: 700;
+              font-size: 32px;
+              line-height: 30px;
+            }
+          }
+
+          .left-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+
+            .left-card {
+              position: relative;
+              margin-top: 20px;
+
+              picture {
+                width: 300px;
+                height: 285px;
+                border-radius: 15px;
+
+                img {
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  border-radius: 15px;
+                }
+              }
+
+              .card-title {
+                position: absolute;
+                padding: 20px;
+                box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.05);
+                background-color: #fff;
+                border-radius: 10px;
+                display: flex;
+                flex-direction: column;
+                max-width: 257px;
+                bottom: -90px;
+                left: 20px;
+
+                h2 {
+                  color: rgba(37, 61, 78, 1);
+                  margin-top: 5px;
+                  font-weight: 700;
+                  font-size: 16px;
+                  line-height: 19px;
+                }
+
+                .subtitle {
+                  margin-top: 8px;
+                  margin-bottom: 17px;
+                  font-size: 16px;
+                  line-height: 26px;
+                  color: rgba(182, 182, 182, 1);
+                  font-weight: 400;
+
+                  span {
+                    color: rgba(59, 183, 126, 1);
+                    font-size: 16px;
+                  }
+                }
+
+                .cart {
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+
+                  .price {
+                    span {
+                      text-decoration: underline;
+                      font-family: "Quicksand", sans-serif;
+                      font-weight: 700;
+                      font-size: 18px;
+                      line-height: 26px;
+                      color: rgba(59, 183, 126, 1);
+                      margin-right: 8px;
+                    }
+
+                    small {
+                      font-family: "Quicksand", sans-serif;
+                      font-weight: 600;
+                      font-size: 14px;
+                      line-height: 26px;
+                      text-decoration: line-through;
+                    }
+                  }
+
+                  .add-cart {
+                    button {
+                      border-radius: 4px;
+                      background-color: rgba(222, 249, 236, 1);
+                      border: none;
+
+                      small {
+                        font-weight: 700;
+                        font-size: 14px;
+                        line-height: 36px;
+                        letter-spacing: 0.5px;
+                        color: rgba(59, 183, 126, 1);
+                        margin-left: 2px;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       }
 
       .right-side {
-        width: 60%;
-        text-align: right;
+        width: 30%;
 
         .category {
           padding: 31px 31px 47px 31px;
           border: 1px solid rgba(236, 236, 236, 1);
           box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.05);
           border-radius: 15px;
+
+          .title {
+            font-family: "Quicksand", sans-serif;
+            color: rgba(37, 61, 78, 1);
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 29px;
+          }
+
+          .category-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+
+            .card {
+              display: flex;
+              align-items: center;
+              border: 1px solid rgba(242, 243, 244, 1);
+              border-radius: 5px;
+              padding: 10px 12px;
+              justify-content: space-between;
+
+              img {
+                margin-right: 15px;
+              }
+
+              span {
+                padding: 0;
+              }
+
+              .count {
+                margin-left: 75px;
+                width: 24px;
+                height: 24px;
+                text-align: center;
+                background-color: rgba(188, 277, 201, 1);
+                border-radius: 20px;
+                color: rgba(37, 91, 78, 1);
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 24px;
+              }
+            }
+          }
+        }
+
+        .tags {
+          padding: 31px;
+          box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.05);
+          border-radius: 15px;
+          border: 1px solid rgba(236, 236, 236, 1);
+          background-color: #fff;
+          margin-top: 30px;
+
+          .title {
+            font-family: "Quicksand", sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 29px;
+            color: rgba(37, 61, 78, 1);
+          }
+
+          .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+
+            button {
+              display: flex;
+              gap: 3px;
+              box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.05);
+              border: 1px solid rgba(236, 236, 236, 1);
+              border-radius: 30px;
+              padding: 5px 10px;
+              background-color: white;
+
+              span {
+                color: rgba(59, 183, 126, 1);
+              }
+            }
+          }
         }
       }
     }
