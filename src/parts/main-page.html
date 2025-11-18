@@ -1,644 +1,865 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <script defer src="/js/components.js"></script>
-        <script defer src="/node_modules/slick-carousel/slick/slick.js"></script>
-        <script defer src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-        <link rel="stylesheet" href="/css/normalize.min.css" />
-        <link rel="stylesheet" href="/css/theme-style.css" />
-    </head>
-    <body>
-        <div class="main-page">
-            <div class="main-container">
-                <div class="banner">
-                    <img src="/img/Section.png" alt="" />
-                    <div class="search">
-                        <div class="input-with-button">
-                            <input type="email" placeholder="Your email address" />
-                            <button type="button">Subscribe</button>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script defer src="/js/components.js"></script>
+    <script defer src="/node_modules/slick-carousel/slick/slick.js"></script>
+    <script defer src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="/css/normalize.min.css" />
+    <link rel="stylesheet" href="/css/theme-style.css" />
+</head>
+<body>
+<div class="main-page">
+    <div class="main-container">
+        <div class="banner">
+            <img src="/img/Section.png" alt="" />
+            <div class="search">
+                <div class="input-with-button">
+                    <input type="email" placeholder="Your email address" />
+                    <button type="button">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="popular-product">
+            <div class="left-side">
+                <div class="left-side-title">
+                    <span>Popular Products</span>
+                    <div class="left-side-catalog">
+                        <ul>
+                            <li>All</li>
+                            <li>Baking material</li>
+                            <li>Fresh Fruits</li>
+                            <li>Milks & Dairies</li>
+                            <li>Meats</li>
+                            <li>Vegetables</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/red_rice.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Fresh Fruit</h3>
+                            <h2>Seeds of Change Organic Red Rice</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>NestFood</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$28.85</span>
+                                    <small>$32.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/chicken_meatballs.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Bread and Juice</h3>
+                            <h2>All Natural Style Chicken Meatballs</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>NestFood</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$52.85</span>
+                                    <small>$55.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/kettle_corn.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Baking material</h3>
+                            <h2>Angie’s Sweet & Salty Kettle Corn</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>NestFood</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$48.85</span>
+                                    <small>$52.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img1.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Baking material</h3>
+                            <h2>Foster Farms Takeout Crispy Classic</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Country Crock</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$17.85</span>
+                                    <small>$19.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img2.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Fresh Fruit</h3>
+                            <h2>Blue Almonds Lightly Salted Vegetables</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Country Crock</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$23.85</span>
+                                    <small>$25.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img3.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Fresh Fruit</h3>
+                            <h2>Chobani Complete Vanilla Greek Yogurt</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Country Crock</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$54.85</span>
+                                    <small>$55.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img4.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Baking material</h3>
+                            <h2>Haagen Caramel Cone Ice Cream Boxed</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Hambger Hel</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$22.85</span>
+                                    <small>$24.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img5.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Fresh Seafood</h3>
+                            <h2>Gorton’s Beer Battered Fish Fillets</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Hambger Hel</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$23.85</span>
+                                    <small>$25.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img6.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Clothing & beauty</h3>
+                            <h2>Encore Seafoods Stuffed Alaskan</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Hambger Hel</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$35.85</span>
+                                    <small>$37.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img7.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Baking material</h3>
+                            <h2>Canada Dry Ginger Ale – 2 L Bottle</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Hambger Hel</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$32.85</span>
+                                    <small>$33.80</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img8.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Baking material</h3>
+                            <h2>Extra virgin olive oil, canola oil, nonfat</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Totino's Pizza</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$58.00</span>
+                                    <small>$60.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img9.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Baking material</h3>
+                            <h2>Frozen vegetables broccoli, spinach</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Totino's Pizza</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$71.00</span>
+                                    <small>$75.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img10.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Fresh Fruit</h3>
+                            <h2>Frozen fruit strawberry, berries</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Maruchan Ramen</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$78.00</span>
+                                    <small>$98.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img11.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Bread and Juice</h3>
+                            <h2>Pre-portioned, low-fat ice cream yogurt</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>Maruchan Ramen</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$79.00</span>
+                                    <small>$99.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img">
+                            <img src="/img/img12.png" alt="" />
+                        </div>
+                        <div class="card-title">
+                            <h3>Baking material</h3>
+                            <h2>Dried fruit: apricots, figs, prunes</h2>
+                            <img src="/img/SSSSS.svg" alt="" />
+                            <small>By <span>USA Noodle Soup</span></small>
+                            <div class="cart">
+                                <div class="price">
+                                    <span>$56.00</span>
+                                    <small>$76.00</small>
+                                </div>
+                                <div class="add-cart">
+                                    <button>
+                                        <img src="/img/green-cart.svg" alt="" />
+                                        <small>Add</small>
+                                    </button>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="popular-product">
-                    <div class="left-side">
-                        <div class="left-side-title">
-                            <span>Popular Products</span>
-                            <div class="left-side-catalog">
-                                <ul>
-                                    <li>All</li>
-                                    <li>Baking material</li>
-                                    <li>Fresh Fruits</li>
-                                    <li>Milks & Dairies</li>
-                                    <li>Meats</li>
-                                    <li>Vegetables</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="cards">
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/red_rice.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Fresh Fruit</h3>
-                                    <h2>Seeds of Change Organic Red Rice</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>NestFood</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$28.85</span>
-                                            <small>$32.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
+                <div class="left-side-card">
+                    <div class="wrapper">
+                        <span class="title">Deals Of The Day</span>
+                        <span class="deals">All Deals ></span>
+                    </div>
+                    <div class="left-cards">
+                        <div class="left-card">
+                            <picture>
+                                <img src="/img/img_1.png" alt="" />
+                            </picture>
+                            <div class="card-title">
+                                <h2>Organic Cage Grade A Large Eggs</h2>
+                                <small class="subtitle">By <span>Hambger Hel</span></small>
+                                <div class="cart">
+                                    <div class="price">
+                                        <span>$21.00</span>
+                                        <small>$24.00</small>
                                     </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/chicken_meatballs.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Bread and Juice</h3>
-                                    <h2>All Natural Style Chicken Meatballs</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>NestFood</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$52.85</span>
-                                            <small>$55.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/kettle_corn.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Baking material</h3>
-                                    <h2>Angie’s Sweet & Salty Kettle Corn</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>NestFood</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$48.85</span>
-                                            <small>$52.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img1.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Baking material</h3>
-                                    <h2>Foster Farms Takeout Crispy Classic</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Country Crock</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$17.85</span>
-                                            <small>$19.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img2.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Fresh Fruit</h3>
-                                    <h2>Blue Almonds Lightly Salted Vegetables</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Country Crock</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$23.85</span>
-                                            <small>$25.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img3.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Fresh Fruit</h3>
-                                    <h2>Chobani Complete Vanilla Greek Yogurt</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Country Crock</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$54.85</span>
-                                            <small>$55.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img4.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Baking material</h3>
-                                    <h2>Haagen Caramel Cone Ice Cream Boxed</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Hambger Hel</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$22.85</span>
-                                            <small>$24.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img5.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Fresh Seafood</h3>
-                                    <h2>Gorton’s Beer Battered Fish Fillets</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Hambger Hel</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$23.85</span>
-                                            <small>$25.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img6.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Clothing & beauty</h3>
-                                    <h2>Encore Seafoods Stuffed Alaskan</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Hambger Hel</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$35.85</span>
-                                            <small>$37.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img7.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Baking material</h3>
-                                    <h2>Canada Dry Ginger Ale – 2 L Bottle</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Hambger Hel</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$32.85</span>
-                                            <small>$33.80</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img8.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Baking material</h3>
-                                    <h2>Extra virgin olive oil, canola oil, nonfat</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Totino's Pizza</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$58.00</span>
-                                            <small>$60.00</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img9.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Baking material</h3>
-                                    <h2>Frozen vegetables broccoli, spinach</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Totino's Pizza</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$71.00</span>
-                                            <small>$75.00</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img10.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Fresh Fruit</h3>
-                                    <h2>Frozen fruit strawberry, berries</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Maruchan Ramen</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$78.00</span>
-                                            <small>$98.00</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img11.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Bread and Juice</h3>
-                                    <h2>Pre-portioned, low-fat ice cream yogurt</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>Maruchan Ramen</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$79.00</span>
-                                            <small>$99.00</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <div class="card-img">
-                                    <img src="/img/img12.png" alt="" />
-                                </div>
-                                <div class="card-title">
-                                    <h3>Baking material</h3>
-                                    <h2>Dried fruit: apricots, figs, prunes</h2>
-                                    <img src="/img/SSSSS.svg" alt="" />
-                                    <small>By <span>USA Noodle Soup</span></small>
-                                    <div class="cart">
-                                        <div class="price">
-                                            <span>$56.00</span>
-                                            <small>$76.00</small>
-                                        </div>
-                                        <div class="add-cart">
-                                            <button>
-                                                <img src="/img/green-cart.svg" alt="" />
-                                                <small>Add</small>
-                                            </button>
-                                        </div>
+                                    <div class="add-cart">
+                                        <button>
+                                            <img src="/img/green-cart.svg" alt="" />
+                                            <small>Add</small>
+                                        </button>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="left-side-card">
-                            <div class="wrapper">
-                                <span class="title">Deals Of The Day</span>
-                                <span class="deals">All Deals ></span>
+                        <div class="left-card">
+                            <picture>
+                                <img src="/img/img_2.png" alt="" />
+                            </picture>
+                            <div class="card-title">
+                                <h2>Naturally Flavored Cinnamon Vanilla</h2>
+                                <small class="subtitle">By <span>Hambger Hel</span></small>
+                                <div class="cart">
+                                    <div class="price">
+                                        <span>$51.00</span>
+                                        <small>$55.00</small>
+                                    </div>
+                                    <div class="add-cart">
+                                        <button>
+                                            <img src="/img/green-cart.svg" alt="" />
+                                            <small>Add</small>
+                                        </button>
+                                    </div>
+                                </div>
                             </div>
-                            <div class="left-cards">
-                                <div class="left-card">
-                                    <picture>
-                                        <img src="/img/img_1.png" alt="" />
-                                    </picture>
-                                    <div class="card-title">
-                                        <h2>Organic Cage Grade A Large Eggs</h2>
-                                        <small class="subtitle">By <span>Hambger Hel</span></small>
-                                        <div class="cart">
-                                            <div class="price">
-                                                <span>$21.00</span>
-                                                <small>$24.00</small>
-                                            </div>
-                                            <div class="add-cart">
-                                                <button>
-                                                    <img src="/img/green-cart.svg" alt="" />
-                                                    <small>Add</small>
-                                                </button>
-                                            </div>
-                                        </div>
+                        </div>
+                        <div class="left-card">
+                            <picture>
+                                <img src="/img/img_3.png" alt="" />
+                            </picture>
+                            <div class="card-title">
+                                <h2>Seeds of Change Organic Watermelon</h2>
+                                <small class="subtitle">By <span>Hambger Hel</span></small>
+                                <div class="cart">
+                                    <div class="price">
+                                        <span>$61.50</span>
+                                        <small>$66.00</small>
+                                    </div>
+                                    <div class="add-cart">
+                                        <button>
+                                            <img src="/img/green-cart.svg" alt="" />
+                                            <small>Add</small>
+                                        </button>
                                     </div>
                                 </div>
-                                <div class="left-card">
-                                    <picture>
-                                        <img src="/img/img_2.png" alt="" />
-                                    </picture>
-                                    <div class="card-title">
-                                        <h2>Naturally Flavored Cinnamon Vanilla</h2>
-                                        <small class="subtitle">By <span>Hambger Hel</span></small>
-                                        <div class="cart">
-                                            <div class="price">
-                                                <span>$51.00</span>
-                                                <small>$55.00</small>
-                                            </div>
-                                            <div class="add-cart">
-                                                <button>
-                                                    <img src="/img/green-cart.svg" alt="" />
-                                                    <small>Add</small>
-                                                </button>
-                                            </div>
-                                        </div>
+                            </div>
+                        </div>
+                        <div class="left-card">
+                            <picture>
+                                <img src="/img/img_4.png" alt="" />
+                            </picture>
+                            <div class="card-title">
+                                <h2>Nestle Coffee Mate Coffee Creamer</h2>
+                                <small class="subtitle">By <span>Totino's Pizza</span></small>
+                                <div class="cart">
+                                    <div class="price">
+                                        <span>$52.80</span>
+                                        <small>$53.80</small>
                                     </div>
-                                </div>
-                                <div class="left-card">
-                                    <picture>
-                                        <img src="/img/img_3.png" alt="" />
-                                    </picture>
-                                    <div class="card-title">
-                                        <h2>Seeds of Change Organic Watermelon</h2>
-                                        <small class="subtitle">By <span>Hambger Hel</span></small>
-                                        <div class="cart">
-                                            <div class="price">
-                                                <span>$61.50</span>
-                                                <small>$66.00</small>
-                                            </div>
-                                            <div class="add-cart">
-                                                <button>
-                                                    <img src="/img/green-cart.svg" alt="" />
-                                                    <small>Add</small>
-                                                </button>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="left-card">
-                                    <picture>
-                                        <img src="/img/img_4.png" alt="" />
-                                    </picture>
-                                    <div class="card-title">
-                                        <h2>Nestle Coffee Mate Coffee Creamer</h2>
-                                        <small class="subtitle">By <span>Totino's Pizza</span></small>
-                                        <div class="cart">
-                                            <div class="price">
-                                                <span>$52.80</span>
-                                                <small>$53.80</small>
-                                            </div>
-                                            <div class="add-cart">
-                                                <button>
-                                                    <img src="/img/green-cart.svg" alt="" />
-                                                    <small>Add</small>
-                                                </button>
-                                            </div>
-                                        </div>
+                                    <div class="add-cart">
+                                        <button>
+                                            <img src="/img/green-cart.svg" alt="" />
+                                            <small>Add</small>
+                                        </button>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
 
-                    <div class="right-side">
-                        <div class="category">
-                            <span class="title">Category</span>
-                            <hr />
-                            <div class="category-cards">
-                                <div class="card">
-                                    <img src="/img/icon1.svg" alt="" />
-                                    <span>Baking material</span>
-                                    <span class="count">11</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon2.svg" alt="" />
-                                    <span>Bread and Juice</span>
-                                    <span class="count">8</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon3.svg" alt="" />
-                                    <span>Clothing & beauty</span>
-                                    <span class="count">4</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon4.svg" alt="" />
-                                    <span>Deals Of The Day</span>
-                                    <span class="count">4</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon5.svg" alt="" />
-                                    <span>Fresh Fruit</span>
-                                    <span class="count">10</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon6.svg" alt="" />
-                                    <span>Fresh Seafood</span>
-                                    <span class="count">5</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon7.svg" alt="" />
-                                    <span>Milks and Dairies</span>
-                                    <span class="count">5</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon8.svg" alt="" />
-                                    <span>Pet Foods & Toy</span>
-                                    <span class="count">2</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon9.svg" alt="" />
-                                    <span>Vegetables</span>
-                                    <span class="count">6</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon10.svg" alt="" />
-                                    <span>Wines & Drinks</span>
-                                    <span class="count">4</span>
-                                </div>
-                                <div class="card">
-                                    <img src="/img/icon11.svg" alt="" />
-                                    <span>Uncategorized</span>
-                                    <span class="count">15</span>
-                                </div>
-                            </div>
+            <div class="right-side">
+                <div class="category">
+                    <span class="title">Category</span>
+                    <hr />
+                    <div class="category-cards">
+                        <div class="card">
+                            <img src="/img/icon1.svg" alt="" />
+                            <span>Baking material</span>
+                            <span class="count">11</span>
                         </div>
-                        <div class="tags">
-                            <span class="title"> Product Tags </span>
-                            <hr />
-                            <div class="buttons">
-                                <button>
-                                    <span><img src="/img/close.svg" alt="" /></span>
-                                    <span>Brown</span>
-                                </button>
-                                <button>
-                                    <span><img src="/img/close.svg" alt="" /></span>
-                                    <span>Coffes</span>
-                                </button>
-                                <button>
-                                    <span><img src="/img/close.svg" alt="" /></span>
-                                    <span>Cream</span>
-                                </button>
-                                <button>
-                                    <span><img src="/img/close.svg" alt="" /></span>
-                                    <span>Hodo Foods</span>
-                                </button>
-                                <button>
-                                    <span><img src="/img/close.svg" alt="" /></span>
-                                    <span>Meats</span>
-                                </button>
-                                <button>
-                                    <span><img src="/img/close.svg" alt="" /></span>
-                                    <span>Organic</span>
-                                </button>
-                                <button>
-                                    <span><img src="/img/close.svg" alt="" /></span>
-                                    <span>Snack</span>
-                                </button>
-                                <button>
-                                    <span><img src="/img/close.svg" alt="" /></span>
-                                    <span>Vegetables</span>
-                                </button>
-                            </div>
+                        <div class="card">
+                            <img src="/img/icon2.svg" alt="" />
+                            <span>Bread and Juice</span>
+                            <span class="count">8</span>
                         </div>
-                    </div>
-                </div>
-                <div class="promo-cards">
-                    <div class="promo-card">
-                        <div class="promo-content">
-                            <h2>Everyday Fresh & Clean with Our Products</h2>
-                            <button class="promo-btn">
-                                Shop Now <span><img src="/img/arrow_white.svg" alt="" /></span>
-                            </button>
+                        <div class="card">
+                            <img src="/img/icon3.svg" alt="" />
+                            <span>Clothing & beauty</span>
+                            <span class="count">4</span>
                         </div>
-                        <img src="/img/onion.png" alt="" />
-                    </div>
-                    <div class="promo-card">
-                        <div class="promo-content">
-                            <h2>Make your Breakfast Healthy and Easy</h2>
-                            <button class="promo-btn">
-                                Shop Now <span><img src="/img/arrow_white.svg" alt="" /></span>
-                            </button>
+                        <div class="card">
+                            <img src="/img/icon4.svg" alt="" />
+                            <span>Deals Of The Day</span>
+                            <span class="count">4</span>
                         </div>
-                        <img src="/img/juice.png" alt="" />
-                    </div>
-                    <div class="promo-card">
-                        <div class="promo-content">
-                            <h2>The best Organic Products Online</h2>
-                            <button class="promo-btn">
-                                Shop Now <span><img src="/img/arrow_white.svg" alt="" /></span>
-                            </button>
+                        <div class="card">
+                            <img src="/img/icon5.svg" alt="" />
+                            <span>Fresh Fruit</span>
+                            <span class="count">10</span>
                         </div>
-                        <img src="/img/vegetable.png" alt="" />
-                    </div>
-                </div>
-                <div class="shop-categories">
-                    <div class="shop-categories-title"><span>Shop by Categories</span> <small>All Categories</small></div>
-                    <div class="shop-categories-cards">
-                        <div class="shop-categories-cards_card">
-                            <img src="/img/icon_1.svg" alt="" />
+                        <div class="card">
+                            <img src="/img/icon6.svg" alt="" />
+                            <span>Fresh Seafood</span>
+                            <span class="count">5</span>
+                        </div>
+                        <div class="card">
+                            <img src="/img/icon7.svg" alt="" />
                             <span>Milks and Dairies</span>
+                            <span class="count">5</span>
                         </div>
-                        <div class="shop-categories-cards_card">
-                            <img src="/img/icon_2.svg" alt="" />
+                        <div class="card">
+                            <img src="/img/icon8.svg" alt="" />
+                            <span>Pet Foods & Toy</span>
+                            <span class="count">2</span>
                         </div>
-                        <div class="shop-categories-cards_card">
-                            <img src="/img/icon_3.svg" alt="" />
+                        <div class="card">
+                            <img src="/img/icon9.svg" alt="" />
+                            <span>Vegetables</span>
+                            <span class="count">6</span>
                         </div>
-                        <div class="shop-categories-cards_card">
-                            <img src="/img/icon_4.svg" alt="" />
+                        <div class="card">
+                            <img src="/img/icon10.svg" alt="" />
+                            <span>Wines & Drinks</span>
+                            <span class="count">4</span>
                         </div>
-                        <div class="shop-categories-cards_card">
-                            <img src="/img/icon_5.svg" alt="" />
+                        <div class="card">
+                            <img src="/img/icon11.svg" alt="" />
+                            <span>Uncategorized</span>
+                            <span class="count">15</span>
                         </div>
-                        <div class="shop-categories-cards_card">
-                            <img src="/img/icon_6.svg" alt="" />
+                    </div>
+                </div>
+                <div class="tags">
+                    <span class="title"> Product Tags </span>
+                    <hr />
+                    <div class="buttons">
+                        <button>
+                            <span><img src="/img/close.svg" alt="" /></span>
+                            <span>Brown</span>
+                        </button>
+                        <button>
+                            <span><img src="/img/close.svg" alt="" /></span>
+                            <span>Coffes</span>
+                        </button>
+                        <button>
+                            <span><img src="/img/close.svg" alt="" /></span>
+                            <span>Cream</span>
+                        </button>
+                        <button>
+                            <span><img src="/img/close.svg" alt="" /></span>
+                            <span>Hodo Foods</span>
+                        </button>
+                        <button>
+                            <span><img src="/img/close.svg" alt="" /></span>
+                            <span>Meats</span>
+                        </button>
+                        <button>
+                            <span><img src="/img/close.svg" alt="" /></span>
+                            <span>Organic</span>
+                        </button>
+                        <button>
+                            <span><img src="/img/close.svg" alt="" /></span>
+                            <span>Snack</span>
+                        </button>
+                        <button>
+                            <span><img src="/img/close.svg" alt="" /></span>
+                            <span>Vegetables</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="promo-cards">
+            <div class="promo-card">
+                <div class="promo-content">
+                    <h2>Everyday Fresh & Clean with Our Products</h2>
+                    <button class="promo-btn">
+                        Shop Now <span><img src="/img/arrow_white.svg" alt="" /></span>
+                    </button>
+                </div>
+                <img src="/img/onion.png" alt="" />
+            </div>
+            <div class="promo-card">
+                <div class="promo-content">
+                    <h2>Make your Breakfast Healthy and Easy</h2>
+                    <button class="promo-btn">
+                        Shop Now <span><img src="/img/arrow_white.svg" alt="" /></span>
+                    </button>
+                </div>
+                <img src="/img/juice.png" alt="" />
+            </div>
+            <div class="promo-card">
+                <div class="promo-content">
+                    <h2>The best Organic Products Online</h2>
+                    <button class="promo-btn">
+                        Shop Now <span><img src="/img/arrow_white.svg" alt="" /></span>
+                    </button>
+                </div>
+                <img src="/img/vegetable.png" alt="" />
+            </div>
+        </div>
+        <div class="container">
+            <div class="shop-categories-title">
+                <span>Shop by Categories </span> <small>All Categories ></small>
+            </div>
+            <div class="shop-categories-cards">
+                <div class="shop-categories-cards_card">
+                    <img src="/img/icon_1.svg" alt="" />
+                    <strong>Milks and Dairies</strong>
+                    <small>5 items</small>
+                </div>
+                <div class="shop-categories-cards_card">
+                    <img src="/img/icon_2.svg" alt="" />
+                    <strong>Wines & Alcohol</strong>
+                    <small>4 items</small>
+                </div>
+                <div class="shop-categories-cards_card">
+                    <img src="/img/icon_3.svg" alt="" />
+                    <strong>Clothing & Beauty</strong>
+                    <small>4 items</small>
+                </div>
+                <div class="shop-categories-cards_card">
+                    <img src="/img/icon_4.svg" alt="" />
+                    <strong>Pet Foods & Toy</strong>
+                    <small>2 items</small>
+                </div>
+                <div class="shop-categories-cards_card">
+                    <img src="/img/icon_5.svg" alt="" />
+                    <strong>Packaged fast food</strong>
+                    <small>11 items</small>
+                </div>
+                <div class="shop-categories-cards_card">
+                    <img src="/img/icon_6.svg" alt="" />
+                    <strong>Baking material</strong>
+                    <small>11 items</small>
+                </div>
+                <div class="shop-categories-cards_card">
+                    <img src="/img/icon_7.svg" alt="" />
+                    <strong>Vegetables & tubers</strong>
+                    <small>6 items</small>
+                </div>
+                <div class="shop-categories-cards_card">
+                    <img src="/img/icon_8.svg" alt="" />
+                    <strong>Fresh Seafood</strong>
+                    <small>5 items</small>
+                </div>
+            </div>
+        </div>
+        <div class="second-container">
+            <div class="wrapper">
+                <div class="title">
+                    <strong>
+                        Top Selling
+                    </strong>
+                </div>
+                <hr>
+                <div class="second-cards">
+                    <div class="second-card">
+                        <img src="/img/img_1-1.png" alt="">
+                        <div class="second-card-title">
+                            <strong>All Natural Style Chicken Meatballs</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price">
+                                <span>$52.85 </span>
+                                <small>$55.80</small>
+                            </div>
                         </div>
-                        <div class="shop-categories-cards_card">
-                            <img src="/img/icon_7.svg" alt="" />
+                    </div>
+                    <div class="second-card">
+                        <img src="/img/img_1-2.png" alt="">
+                        <div class="second-card-title">
+                            <strong>Angie’s Sweet & Salty Kettle Corn</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price">
+                                <span>$48.85 </span>
+                                <small>$52.80</small>
+                            </div>
                         </div>
-                        <div class="shop-categories-cards_card">
-                            <img src="/img/icon_8.svg" alt="" />
+                    </div>
+                    <div class="second-card">
+                        <img src="/img/img_1-3.png" alt="">
+                        <div class="second-card-title">
+                            <strong>Gorton’s Beer Battered Fish Fillets</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price">
+                                <span>$23.85  </span>
+                                <small>$25.80</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wrapper">
+                <div class="title">
+                    <strong>
+                        Trending Products
+                    </strong>
+                </div>
+                <hr>
+                <div class="second-cards">
+                    <div class="second-card">
+                        <img src="/img/img_2-1.png" alt="">
+                        <div class="second-card-title">
+                            <strong>Seeds of Change Organic Watermelon</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price">
+                                <span>$61.50 </span>
+                                <small>$66.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="second-card">
+                        <img src="/img/img_2-2.png" alt="">
+                        <div class="second-card-title">
+                            <strong>Frozen vegetables broccoli, spinach</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price">
+                                <span>$71.00 </span>
+                                <small>$75.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="second-card">
+                        <img src="/img/img_2-3.png" alt="">
+                        <div class="second-card-title">
+                            <strong>Gorton’s Beer Battered Fish Fillets</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price">
+                                <span>$23.85 </span>
+                                <small>$25.80</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wrapper">
+                <div class="title">
+                    <strong>
+                        Recently added
+                    </strong>
+                </div>
+                <hr>
+                <div class="second-cards">
+                    <div class="second-card">
+                        <img src="/img/img_3-1.png" alt="">
+                        <div class="second-card-title">
+                            <strong>Seeds of Change Organic Red Rice</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price"><span>$28.85 </span>
+                                <small>$32.80</small></div>
+                        </div>
+                    </div>
+                    <div class="second-card">
+                        <img src="/img/img_3-2.png" alt="">
+                        <div class="second-card-title">
+                            <strong>All Natural Style Chicken Meatballs</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price"><span>$52.85 </span>
+                                <small>$55.80</small></div>
+                        </div>
+                    </div>
+                    <div class="second-card">
+                        <img src="/img/img_3-3.png" alt="">
+                        <div class="second-card-title">
+                            <strong>Angie’s Sweet & Salty Kettle Corn</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price"><span>$48.85 </span>
+                                <small>$52.80</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wrapper">
+                <div class="title">
+                    <strong>
+                        Top Rated
+                    </strong>
+                </div>
+                <hr>
+                <div class="second-cards">
+                    <div class="second-card">
+                        <img src="/img/img_4-1.png" alt="">
+                        <div class="second-card-title">
+                            <strong>Blue Almonds Lightly Salted Vegetables</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price"><span>$23.85 </span>
+                                <small>$25.80</small></div>
+                        </div>
+                    </div>
+                    <div class="second-card">
+                        <img src="/img/img_4-2.png" alt="">
+                        <div class="second-card-title">
+                            <strong>Organic Cage Grade A Large Eggs</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price"><span>$21.00 </span>
+                                <small>$24.00</small></div>
+                        </div>
+                    </div>
+                    <div class="second-card">
+                        <img src="/img/img_4-3.png" alt="">
+                        <div class="second-card-title">
+                            <strong>All Natural Style Chicken Meatballs</strong>
+                            <img src="/img/SSSSS.svg" alt="">
+                            <div class="price"><span>$52.85 </span>
+                                <small>$55.80</small></div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </body>
+        <div class="container">
+            <div class="bg-img">
+                <img src="/img/footer-bg.png" alt="">
+            </div>
+            <div class="prices-cards">
+                <div class="card">
+                    <img src="/img/i1.svg" alt="">
+                    <div class="title">
+                        <strong>Best prices & offers</strong>
+                        <small>Orders $50 or more</small>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/img/i2.svg" alt="">
+                    <div class="title">
+                        <strong>Free delivery</strong>
+                        <small>24/7 amazing services</small>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/img/i3.svg" alt="">
+                    <div class="title">
+                        <strong>Great daily deal</strong>
+                        <small>When you sign up</small>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/img/i4.svg" alt="">
+                    <div class="title">
+                        <strong>Wide assortment</strong>
+                        <small>Mega Discounts</small>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/img/i5.svg" alt="">
+                    <div class="title">
+                        <strong>Easy returns</strong>
+                        <small>Within 30 days</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
 </html>
